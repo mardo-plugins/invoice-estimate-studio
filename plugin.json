@@ -1,0 +1,21 @@
+{
+  "api": 1,
+  "id": "mardo.invoice-estimate-studio",
+  "name": "Invoice & Estimate Studio",
+  "description": "Bill time and line items in exact minor units. Review taxes, print invoices, and track outstanding balances by client, currency and age.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown"],
+  "permissions": ["clipboard", "files"],
+  "commands": [
+    {"id": "invoice.review", "title": "Invoice Studio · Review and export this document"},
+    {"id": "invoice.vault", "title": "Invoice Studio · Open receivables dashboard"},
+    {"id": "invoice.template", "title": "Invoice Studio · Copy starter invoice"}
+  ],
+  "settings": [
+    {"id": "folder", "type": "text", "title": "Receivables folder relative to project (empty for whole project)", "default": ""},
+    {"id": "asOf", "type": "text", "title": "Aging date YYYY-MM-DD (empty for today)", "default": ""}
+  ]
+}
